@@ -1,0 +1,40 @@
+==================== 2026-11-20T07:36:56.711110Z | 01a1f7e3-1483-7a60-ba63-35d3f8764682 ====================
+07:36:56.711517 [info ]: Installing dbt project and profile setup
+07:36:56.726962 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+07:36:56.727274 [info ]: Success Project created successfully!
+07:36:56.727390 [info ]: Info Project name: jaffle_shop
+07:36:56.727518 [info ]: Info Project directory: jaffle_shop
+==================== 2026-11-20T07:38:47.123774Z | 01a1f7e4-c3d1-7a81-8033-996c4af0a207 ====================
+07:38:47.123998 [info ]: Installing dbt project and profile setup
+07:38:47.126630 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+07:38:47.137860 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+07:38:47.138165 [info ]: Success Project created successfully!
+07:38:47.138315 [info ]: Info Project name: jaffle_shop_1
+07:38:47.138463 [info ]: Info Project directory: jaffle_shop_1
+07:38:47.669853 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully [546ms]
+==================== 2026-11-20T07:46:44.415283Z | 01a1f7ec-0c3c-7021-ab02-49d54ddfe99e ====================
+07:46:44.415490 [info ]: Installing dbt project and profile setup
+07:46:44.430755 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+07:46:44.430998 [info ]: Success Project created successfully!
+07:46:44.431113 [info ]: Info Project name: airbnb
+07:46:44.431207 [info ]: Info Project directory: airbnb
+07:46:44.946001 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully [530ms]
+[0m20:46:35.432254 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002218C0738C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022189B5B610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002218EACFC50>]}
+
+
+============================== 20:46:35.443538 | df8fb8e1-3ac4-48c4-b036-43d56be2d48c ==============================
+[0m20:46:35.443538 [info ] [MainThread]: Running with dbt=1.12.6
+[0m20:46:35.444093 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\prija\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt docs generate', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m20:46:35.444526 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\prija\OneDrive\dbt2\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:46:35.445359 [debug] [MainThread]: Command `dbt docs generate` failed at 20:46:35.445264 after 0.20 seconds
+[0m20:46:35.445628 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002218E912EA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002218EB057F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002218EAE3570>]}
+[0m20:46:35.445885 [debug] [MainThread]: Flushing usage events
+[0m20:46:36.566461 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,1 @@
+{% set output = [] %}{% for result in adapter.get_columns_in_relation(source('airbnb', 'hosts')) %} {% do output.append({"column": result.name, "dtype": result.dtype}) %} {% endfor %} {{ tojson(output) }}

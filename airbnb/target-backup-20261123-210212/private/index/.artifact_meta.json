@@ -1,0 +1,25 @@
+{
+  "target_dir": "C:\\Users\\prija\\OneDrive\\dbt2\\airbnb\\target",
+  "fingerprints": {
+    "sources.json": {
+      "size": 612,
+      "modified_secs": 1795251450
+    },
+    "run_results.json": {
+      "size": 401,
+      "modified_secs": 1795446673
+    },
+    "manifest.json": {
+      "size": 784495,
+      "modified_secs": 1795446673
+    },
+    "semantic_manifest.json": {
+      "size": 234,
+      "modified_secs": 1795446671
+    }
+  },
+  "write_source": "DirectWrite",
+  "context_dir": null,
+  "context_fingerprints": {},
+  "source_identity": null
+}

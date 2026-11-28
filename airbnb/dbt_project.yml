@@ -1,0 +1,48 @@
+name: airbnb
+
+profile: airbnb
+
+seed-paths: ["seeds"]
+analysis-paths: ["analysis"]
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+asset-paths: ["assets"]
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  # Builds seeds into '<your_schema_name>_raw'
+  airbnb:
+    +schema: raw
+
+on-run-start:
+  - "CREATE TABLE IF NOT EXISTS {{ target.schema }}.audit_log (
+      model_name STRING,
+      run_timestamp TIMESTAMP
+    )"
+
+models:
+  airbnb:
+    +grants:
+      select: ["transform", "reporter"]
+    +post-hook:
+      - "INSERT INTO {{ target.schema }}.audit_log VALUES ('{{ this }}', CURRENT_TIMESTAMP)"
+    +static_analysis: strict
+    dim:
+      +materialized: table
+    src:
+      +materialized: ephemeral
+    fct:
+      +tags: ["fact"]
+
+data_tests:
+  +store_failures: true
+  +schema: _test_failures
+flags:
+  require_generic_test_arguments_property: true
+
+vars:
+  user_name: "Prijan Kurup"

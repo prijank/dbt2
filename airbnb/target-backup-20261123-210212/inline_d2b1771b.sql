@@ -1,0 +1,1 @@
+{{ select_positive_values('dim_listings_cleansed', 'price') }}
