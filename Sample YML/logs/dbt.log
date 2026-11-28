@@ -1,0 +1,119 @@
+==================== 2026-11-12T13:22:49.916623Z | 01a1cfec-dfb7-7070-a26e-b2f7e2f2dfe0 ====================
+==================== 2026-11-14T07:07:03.495264Z | 01a1d8e1-8fb2-76f3-97cc-3df4e73853ce ====================
+07:07:03.503356 [info ]: dbt 2.0.11
+07:07:03.585457 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [90ms]
+==================== 2026-11-14T07:07:05.013620Z | 01a1d8e1-95b3-7ca0-b011-b22ab5bea6a3 ====================
+==================== 2026-11-14T07:07:06.960729Z | 01a1d8e1-9d4c-7121-9a82-d509aaae431e ====================
+07:07:07.499167 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [538ms]
+07:07:17.697032 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [12.7s]
+==================== 2026-11-14T07:11:34.822254Z | 01a1d8e5-b3a3-79e0-9d68-b801005584d0 ====================
+==================== 2026-11-14T07:11:34.895137Z | 01a1d8e5-b3ec-7cc0-8a54-5b3855374be3 ====================
+07:11:35.381152 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [486ms]
+07:11:42.524783 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [7.7s]
+==================== 2026-11-14T07:14:52.414701Z | 01a1d8e8-b77a-7d93-b795-3f215835c10f ====================
+==================== 2026-11-14T07:14:52.514994Z | 01a1d8e8-b7df-7732-a594-aacc994c4cef ====================
+07:14:53.054480 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [539ms]
+07:15:02.562477 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [10.1s]
+==================== 2026-11-14T07:50:09.722131Z | 01a1d909-0635-79b3-a8b7-7bc72e31d1e5 ====================
+==================== 2026-11-14T07:50:10.476119Z | 01a1d909-069b-72a1-8051-6f05a70c73ac ====================
+07:50:11.211157 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [735ms]
+07:50:22.748803 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [13.0s]
+==================== 2026-11-14T08:05:52.231285Z | 01a1d917-67e4-70e2-b6b3-03b965432670 ====================
+==================== 2026-11-14T08:05:52.279108Z | 01a1d917-6814-7093-a7a7-6caa66777e52 ====================
+08:05:52.751157 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [472ms]
+08:05:59.420456 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [7.2s]
+==================== 2026-11-17T15:23:03.996138Z | 01a1ea1a-bfa4-7f91-98a1-222ed9d0642a ====================
+15:23:04.004506 [info ]: dbt 2.0.11
+15:23:04.098367 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [102ms]
+==================== 2026-11-17T15:23:06.007483Z | 01a1ea1a-c794-7cf3-9fa0-92563dc291d6 ====================
+==================== 2026-11-17T15:23:07.823397Z | 01a1ea1a-cea9-78f0-a8ae-bc6ecb48390c ====================
+15:23:08.861674 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [1.0s]
+15:23:18.568956 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [12.6s]
+==================== 2026-11-20T05:49:54.635084Z | 01a1f781-162d-7ce3-b33a-d6bee8433bb7 ====================
+05:49:54.645451 [info ]: dbt 2.0.11
+05:49:54.755034 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [119ms]
+==================== 2026-11-20T05:49:56.345687Z | 01a1f781-1cf4-7e33-a0a1-a9651bdc7fee ====================
+==================== 2026-11-20T05:49:59.356174Z | 01a1f781-28b6-7443-8078-94e0b5ec62fd ====================
+05:50:00.396277 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [1.0s]
+05:50:14.053381 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [17.7s]
+==================== 2026-11-20T06:54:36.314464Z | 01a1f7bc-5117-7eb3-9a01-f7b75b6a1d1a ====================
+06:54:36.314730 [info ]: dbt 2.0.11
+06:54:36.330104 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [15ms]
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c3-d841-76e2-b3ea-e8e92d73a827","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":20368,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.669021Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe debug --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c3-d841-76e2-b3ea-e8e92d73a827","level":"debug","msg":"running dbt with arguments {\"command\":\"debug\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":20368,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.669037Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-d841-76e2-b3ea-e8e92d73a827","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":20368,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.669225Z"}}
+{"data":{"msg":"Loading ~/.dbt/profiles.yml"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-d841-76e2-b3ea-e8e92d73a827","level":"info","msg":"Loading ~/.dbt/profiles.yml","name":"Generic","pid":20368,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.674331Z"}}
+{"data":{},"info":{"category":"","code":"1001","extra":{},"invocation_id":"01a1f7c3-d841-76e2-b3ea-e8e92d73a827","level":"error","msg":"[error] [IoError (dbt1001)]: Profile 'retail_analytics' not found in profiles.yml\n  --> dbt_project.yml:13:10","name":"IoError","pid":20368,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.675192Z"}}
+{"data":{"completed_at":"2026-11-20T07:02:50.299726Z","elapsed":0.6307750940322876,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c3-d841-76e2-b3ea-e8e92d73a827","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'debug' with 1 error [630ms]","name":"CommandCompleted","pid":20368,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.299845Z"}}
+==================== 2026-11-20T07:02:50.418482Z | 01a1f7c3-db2c-7ea3-a095-049920f78a3c ====================
+07:02:50.418872 [info ]: dbt 2.0.9
+07:02:50.901503 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [483ms]
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c3-dd55-7de0-8f7d-385a037092a9","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":41644,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.967777Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe parse --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c3-dd55-7de0-8f7d-385a037092a9","level":"debug","msg":"running dbt with arguments {\"command\":\"parse\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":41644,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.967792Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-dd55-7de0-8f7d-385a037092a9","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":41644,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.967965Z"}}
+{"data":{"msg":"Loading ~/.dbt/profiles.yml"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-dd55-7de0-8f7d-385a037092a9","level":"info","msg":"Loading ~/.dbt/profiles.yml","name":"Generic","pid":41644,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.971965Z"}}
+{"data":{},"info":{"category":"","code":"1001","extra":{},"invocation_id":"01a1f7c3-dd55-7de0-8f7d-385a037092a9","level":"error","msg":"[error] [IoError (dbt1001)]: Profile 'retail_analytics' not found in profiles.yml\n  --> dbt_project.yml:13:10","name":"IoError","pid":41644,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.972710Z"}}
+{"data":{"completed_at":"2026-11-20T07:02:51.436041Z","elapsed":0.4683462977409363,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c3-dd55-7de0-8f7d-385a037092a9","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'parse' with 1 error [468ms]","name":"CommandCompleted","pid":41644,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:51.436116Z"}}
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c4-3e28-7213-8024-f6b70150a8c2","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":49576,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.757999Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe debug --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c4-3e28-7213-8024-f6b70150a8c2","level":"debug","msg":"running dbt with arguments {\"command\":\"debug\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":49576,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.758023Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-3e28-7213-8024-f6b70150a8c2","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":49576,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.758280Z"}}
+{"data":{"msg":"Loading ~/.dbt/profiles.yml"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-3e28-7213-8024-f6b70150a8c2","level":"info","msg":"Loading ~/.dbt/profiles.yml","name":"Generic","pid":49576,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.766440Z"}}
+{"data":{},"info":{"category":"","code":"1001","extra":{},"invocation_id":"01a1f7c4-3e28-7213-8024-f6b70150a8c2","level":"error","msg":"[error] [IoError (dbt1001)]: Profile 'retail_analytics' not found in profiles.yml\n  --> dbt_project.yml:13:10","name":"IoError","pid":49576,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.768709Z"}}
+{"data":{"completed_at":"2026-11-20T07:03:16.282286Z","elapsed":0.524383008480072,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c4-3e28-7213-8024-f6b70150a8c2","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'debug' with 1 error [524ms]","name":"CommandCompleted","pid":49576,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:16.282431Z"}}
+==================== 2026-11-20T07:03:16.397910Z | 01a1f7c4-40a7-73d1-a1ea-03b04897546e ====================
+07:03:16.398244 [info ]: dbt 2.0.9
+07:03:16.929402 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [531ms]
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c4-4311-7211-99fe-c14549cbf4e1","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":46160,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.014520Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe parse --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c4-4311-7211-99fe-c14549cbf4e1","level":"debug","msg":"running dbt with arguments {\"command\":\"parse\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":46160,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.014544Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-4311-7211-99fe-c14549cbf4e1","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":46160,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.014869Z"}}
+{"data":{"msg":"Loading ~/.dbt/profiles.yml"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-4311-7211-99fe-c14549cbf4e1","level":"info","msg":"Loading ~/.dbt/profiles.yml","name":"Generic","pid":46160,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.023976Z"}}
+{"data":{},"info":{"category":"","code":"1001","extra":{},"invocation_id":"01a1f7c4-4311-7211-99fe-c14549cbf4e1","level":"error","msg":"[error] [IoError (dbt1001)]: Profile 'retail_analytics' not found in profiles.yml\n  --> dbt_project.yml:13:10","name":"IoError","pid":46160,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.025498Z"}}
+{"data":{"completed_at":"2026-11-20T07:03:17.536261Z","elapsed":0.5218659043312073,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c4-4311-7211-99fe-c14549cbf4e1","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'parse' with 1 error [521ms]","name":"CommandCompleted","pid":46160,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.536417Z"}}
+==================== 2026-11-20T07:03:55.879756Z | 01a1f7c4-dae2-7a80-9c15-1e9989140889 ====================
+==================== 2026-11-20T07:03:55.966033Z | 01a1f7c4-db39-75f3-8bbd-376ba7e89066 ====================
+07:03:56.524137 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [558ms]
+07:04:04.158769 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [8.3s]

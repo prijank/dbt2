@@ -1,0 +1,4 @@
+packages:
+- local: vendor/retail_helpers
+  name: retail_helpers
+sha1_hash: 6eb3df963614a2ad84bf56c32b0abdb70395e6d1

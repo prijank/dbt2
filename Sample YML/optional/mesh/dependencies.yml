@@ -1,0 +1,8 @@
+# Place at the project root if using dbt Mesh and the upstream project exists.
+# Keep the local package in packages.yml, or consolidate supported declarations
+# into this file without declaring the same package twice.
+projects:
+  - name: finance_shared
+# Alternative combined setup:
+# packages:
+#   - local: vendor/retail_helpers

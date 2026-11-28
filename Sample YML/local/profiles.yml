@@ -1,0 +1,26 @@
+# Copy to %USERPROFILE%/.dbt or use --profiles-dir.
+# Browser SSO assumes your Snowflake account supports it.
+retail_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('DBT_SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('DBT_SNOWFLAKE_USER') }}"
+      authenticator: externalbrowser
+      role: "{{ env_var('DBT_SNOWFLAKE_DEV_ROLE', 'DBT_DEV_ROLE') }}"
+      database: "{{ env_var('DBT_DATABASE', 'RETAIL_ANALYTICS') }}"
+      warehouse: "{{ env_var('DBT_WAREHOUSE', 'TRAINING_WH') }}"
+      schema: "{{ env_var('DBT_DEV_SCHEMA', 'PK_DEV') }}"
+      threads: 4
+    ci:
+      type: snowflake
+      account: "{{ env_var('DBT_SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('DBT_SNOWFLAKE_CI_USER') }}"
+      private_key_path: "{{ env_var('DBT_SNOWFLAKE_CI_KEY_PATH') }}"
+      # For an encrypted key, add private_key_passphrase via a secret env_var.
+      role: DBT_CI_ROLE
+      database: "{{ env_var('DBT_DATABASE', 'RETAIL_ANALYTICS') }}"
+      warehouse: "{{ env_var('DBT_WAREHOUSE', 'TRAINING_WH') }}"
+      schema: "{{ env_var('DBT_CI_SCHEMA') }}"
+      threads: 4

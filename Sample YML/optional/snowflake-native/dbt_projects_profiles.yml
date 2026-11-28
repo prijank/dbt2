@@ -1,0 +1,31 @@
+# For the Snowflake-managed runtime. Account and user are placeholders.
+retail_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "_"
+      user: "_"
+      database: "{{ env_var('DBT_DATABASE') }}"
+      warehouse: TRAINING_WH
+      role: DBT_DEV_ROLE
+      schema: PK_DEV
+      threads: 4
+    ci:
+      type: snowflake
+      account: "_"
+      user: "_"
+      database: "{{ env_var('DBT_DATABASE') }}"
+      warehouse: TRAINING_WH
+      role: DBT_CI_ROLE
+      schema: DBT_CI
+      threads: 4
+    prod:
+      type: snowflake
+      account: "_"
+      user: "_"
+      database: "{{ env_var('DBT_DATABASE') }}"
+      warehouse: TRAINING_WH
+      role: DBT_DEPLOY_ROLE
+      schema: DBT_PROD
+      threads: 4

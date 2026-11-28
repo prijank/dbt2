@@ -1,0 +1,13 @@
+version: 2
+exposures:
+  - name: finance_daily_sales_dashboard
+    label: Finance Daily Sales
+    type: dashboard
+    maturity: medium
+    url: https://example.invalid/finance/daily-sales
+    description: Tracks net revenue by original sale date.
+    depends_on:
+      - ref('fct_order_items')
+    owner:
+      name: Finance Analytics
+      email: finance-analytics@example.invalid

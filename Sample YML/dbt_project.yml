@@ -1,0 +1,170 @@
+# dbt_project.yml | Snowflake retail analytics
+# Reference: https://docs.getdbt.com/reference/dbt_project.yml
+# The active example targets dbt Core 1.12. Optional entries appear commented
+# in reference order. Enable them only with the corresponding resources,
+# engine, platform identifiers, or installed package.
+# Local profile credentials and targets belong in profiles.yml.
+# Package declarations belong in packages.yml or dependencies.yml.
+
+# Project identity
+name: retail_analytics
+config-version: 2
+version: "1.0.0"
+profile: retail_analytics
+
+# Resource paths relative to this file
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+# Add docs/ if you store docs blocks there. Keep models/ and any other
+# directories where you put docs blocks in this explicit search list.
+docs-paths: ["models", "docs"]
+asset-paths: ["assets"]
+function-paths: ["functions"]  # Requires an engine that supports dbt UDFs.
+# osi-paths: ["OSI"]           # Open Semantic Interchange documents.
+# check-paths: ["checks"]     # dbt v2 project metadata checks.
+# skill-paths: ["skills"]      # dbt agent skills on supported versions.
+
+# Generated output and package installation
+packages-install-path: dbt_packages
+# dbt clean removes these directories. Keep source folders out of this list.
+clean-targets: ["target", "dbt_packages"]
+
+# Engine configuration
+query-comment: "retail_analytics"
+# This is an engine compatibility constraint, not the project release above.
+# To try dbt v2, adjust the range and review the optional settings first.
+require-dbt-version: [">=1.12.0", "<1.13.0"]
+flags:
+  require_corrected_analysis_fqns: true  # Enables project analysis configs.
+
+# dbt platform metadata. Replace example IDs with your own before enabling.
+# dbt-cloud:
+#   project-id: 123456
+#   defer-env-id: 234567
+#   account_id: 345678          # v2 only. The underscore is intentional.
+#   account-host: cloud.getdbt.com  # Use your actual access host if different.
+
+# Resource defaults use + to distinguish configs from project/folder names.
+analyses:
+  retail_analytics:
+    +enabled: true
+
+exposures:
+  retail_analytics:
+    +enabled: true
+
+quoting:
+  database: false
+  schema: false
+  identifier: false
+  # snowflake_ignore_case: false  # v2 Snowflake. Align with session settings.
+
+# Semantic Layer resource examples. Define the resources in properties YAML.
+# metrics:
+#   retail_analytics:
+#     +enabled: true
+
+models:
+  retail_analytics:
+    +materialized: view
+    +persist_docs:
+      relation: true
+      columns: true
+    staging:
+      +schema: staging
+      +tags: ["staging"]
+    intermediate:
+      +schema: intermediate
+      +tags: ["intermediate"]
+    marts:
+      +schema: marts
+      +materialized: table
+      +tags: ["mart"]
+      fct_order_items:
+        +materialized: incremental
+        +incremental_strategy: merge
+        +unique_key: order_item_id
+        +on_schema_change: fail
+        # In SQL, implement is_incremental() and account for refund updates.
+        # The merge key identifies rows. Add unique and not_null data tests.
+
+seeds:
+  retail_analytics:
+    +schema: reference
+    +quote_columns: false
+    order_status:
+      +column_types:
+        status_code: varchar(20)
+
+# semantic-models:
+#   retail_analytics:
+#     +enabled: true
+
+# saved-queries:
+#   retail_analytics:
+#     daily_sales:
+#       +cache:
+#         enabled: true  # Enable only with supported Semantic Layer caching.
+
+# skills:
+#   retail_analytics:
+#     +enabled: true  # On a version that supports dbt agent skills.
+
+snapshots:
+  retail_analytics:
+    +schema: history
+    # Define the snapshot's relation, unique key, and strategy in its YAML.
+
+sources:
+  retail_analytics:
+    +enabled: true
+    # Define raw database/schema, tables and freshness in source properties.
+
+# checks:                      # dbt v2.
+#   retail_analytics:
+#     +severity: error
+
+data_tests:
+  retail_analytics:
+    +severity: error
+    +store_failures: false
+
+# The reference's naming section also documents unit_tests.
+unit_tests:
+  retail_analytics:
+    +enabled: true
+
+# info_schema:                 # dbt v2 metadata schema.
+#   version: 1
+
+# Project variables are used only when a model or macro reads var().
+vars:
+  reporting_currency: INR
+  refund_lookback_days: 7
+
+# Training examples. Enable only if you want these extra Snowflake queries.
+# on-run-start:
+#   - "select current_role() as execution_role"
+# on-run-end:
+#   - "select current_warehouse() as execution_warehouse"
+
+# Enable after declaring and installing dbt_utils. Put overrides in macros/.
+# dispatch:
+#   - macro_namespace: dbt_utils
+#     search_order: [retail_analytics, dbt_utils]
+
+# Controls references to this project's models when installed as a package.
+# Snowflake privileges are managed separately.
+restrict-access: false
+
+# functions:
+#   retail_analytics:
+#     +schema: utilities      # Requires a supported engine and a UDF definition.
+
+# With dbt's default schema naming, target schema PK_DEV and custom schema
+# marts resolve to PK_DEV_MARTS in Snowflake with unquoted identifiers.
+# Match resource-specific config paths to your actual folders and names.

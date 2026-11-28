@@ -1,0 +1,11 @@
+==================== 2026-11-17T15:27:17.904818Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-11-17T15:27:17.905121Z | f1dc950f-d692-4079-9bd6-8846701eb4ce ====================
+15:27:17.905164 [info ]: Starting dbt LSP server
+15:27:17.905201 [info ]: Connecting to LSP client on port 8000
+15:27:17.908653 [info ]: Successfully connected to LSP client
+15:27:17.908688 [info ]: Creating LSP service...
+15:27:17.910726 [info ]: Creating LSP server...
+15:27:17.910738 [info ]: Starting LSP server...
+15:27:18.133310 [info ]: Loading ~/.dbt/profiles.yml
+15:27:21.618249 [debug]: Ignoring unsupported LSP notification
+15:28:35.501734 [info ]: Loading ~/.dbt/profiles.yml

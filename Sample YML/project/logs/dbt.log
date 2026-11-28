@@ -1,0 +1,90 @@
+==================== 2026-11-14T07:07:03.495271Z | 01a1d8e1-8fb2-71d2-88d0-d1d21d5cc764 ====================
+07:07:03.503363 [info ]: dbt 2.0.11
+07:07:03.571166 [info ]: Loading packages.yml
+07:07:03.571383 [info ]: Installing packages
+07:07:03.583001 [info ]: Installing retail_helpers
+07:07:03.584942 [info ]: Failed retail_helpers
+07:07:03.585419 [info ]:  Installed 1 package
+07:07:03.585628 [error]: [IoError (dbt1001)]: Failed to create symlink from ..\vendor\retail_helpers to C:\Users\prija\OneDrive\dbt2\Sample YML\project\dbt_packages\retail_helpers: A required privilege is not held by the client. (os error 1314): A required privilege is not held by the client. (os error 1314)
+07:07:03.586171 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' with 1 error [90ms]
+==================== 2026-11-17T15:23:03.996164Z | 01a1ea1a-bfa4-7912-b2d7-b90e6ea187dc ====================
+15:23:04.004501 [info ]: dbt 2.0.11
+15:23:04.079878 [info ]: Loading packages.yml
+15:23:04.079964 [info ]: Installing packages
+15:23:04.091391 [info ]: Installing retail_helpers
+15:23:04.094544 [info ]: Failed retail_helpers
+15:23:04.095988 [info ]:  Installed 1 package
+15:23:04.096929 [error]: [IoError (dbt1001)]: Failed to create symlink from ..\vendor\retail_helpers to C:\Users\prija\OneDrive\dbt2\Sample YML\project\dbt_packages\retail_helpers: A required privilege is not held by the client. (os error 1314): A required privilege is not held by the client. (os error 1314)
+15:23:04.100783 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' with 1 error [104ms]
+==================== 2026-11-20T05:49:54.635072Z | 01a1f781-162d-7f10-ba6e-a8b70d9750cb ====================
+05:49:54.645436 [info ]: dbt 2.0.11
+05:49:54.736951 [info ]: Loading packages.yml
+05:49:54.737020 [info ]: Installing packages
+05:49:54.750214 [info ]: Installing retail_helpers
+05:49:54.753461 [info ]: Failed retail_helpers
+05:49:54.754784 [info ]:  Installed 1 package
+05:49:54.755713 [error]: [IoError (dbt1001)]: Failed to create symlink from ..\vendor\retail_helpers to C:\Users\prija\OneDrive\dbt2\Sample YML\project\dbt_packages\retail_helpers: A required privilege is not held by the client. (os error 1314): A required privilege is not held by the client. (os error 1314)
+05:49:54.757814 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' with 1 error [122ms]
+==================== 2026-11-20T06:54:36.298122Z | 01a1f7bc-5106-78e1-9fc6-1b08f378fd04 ====================
+06:54:36.298655 [info ]: dbt 2.0.11
+06:54:36.315671 [info ]: Loading packages.yml
+06:54:36.315705 [info ]: Installing packages
+06:54:36.321458 [info ]: Installing retail_helpers
+06:54:36.323059 [info ]: Failed retail_helpers
+06:54:36.323147 [info ]:  Installed 1 package
+06:54:36.323312 [error]: [IoError (dbt1001)]: Failed to create symlink from ..\vendor\retail_helpers to C:\Users\prija\OneDrive\dbt2\Sample YML\project\dbt_packages\retail_helpers: A required privilege is not held by the client. (os error 1314): A required privilege is not held by the client. (os error 1314)
+06:54:36.323755 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' with 1 error [25ms]
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c3-d802-7881-bc67-c131b05a4467","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":37120,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.607815Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe debug --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c3-d802-7881-bc67-c131b05a4467","level":"debug","msg":"running dbt with arguments {\"command\":\"debug\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":37120,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.607845Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-d802-7881-bc67-c131b05a4467","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":37120,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.608220Z"}}
+{"data":{"msg":"Loading ~/.dbt/profiles.yml"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-d802-7881-bc67-c131b05a4467","level":"info","msg":"Loading ~/.dbt/profiles.yml","name":"Generic","pid":37120,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.618325Z"}}
+{"data":{},"info":{"category":"","code":"1001","extra":{},"invocation_id":"01a1f7c3-d802-7881-bc67-c131b05a4467","level":"error","msg":"[error] [IoError (dbt1001)]: Profile 'retail_analytics' not found in profiles.yml\n  --> dbt_project.yml:4:10","name":"IoError","pid":37120,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.619899Z"}}
+{"data":{"completed_at":"2026-11-20T07:02:50.290943Z","elapsed":0.6833934783935547,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c3-d802-7881-bc67-c131b05a4467","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'debug' with 1 error [683ms]","name":"CommandCompleted","pid":37120,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.291077Z"}}
+==================== 2026-11-20T07:02:50.375083Z | 01a1f7c3-db03-7140-8376-91bb5933a7b8 ====================
+07:02:50.375715 [info ]: dbt 2.0.9
+07:02:50.397412 [info ]: Loading packages.yml
+07:02:50.397475 [info ]: Installing packages
+07:02:50.402245 [info ]: Installing retail_helpers
+07:02:50.404068 [info ]: Failed retail_helpers
+07:02:50.404205 [info ]:  Installed 1 package
+07:02:50.404552 [error]: [IoError (dbt1001)]: Failed to create symlink from ..\vendor\retail_helpers to C:\Users\prija\OneDrive\dbt2\Sample YML\project\dbt_packages\retail_helpers: A required privilege is not held by the client. (os error 1314): A required privilege is not held by the client. (os error 1314)
+07:02:50.879581 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' with 1 error [504ms]
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c3-dd3f-7943-bcfa-95cb3dedf4e6","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":29876,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.946873Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe parse --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c3-dd3f-7943-bcfa-95cb3dedf4e6","level":"debug","msg":"running dbt with arguments {\"command\":\"parse\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":29876,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.946897Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-dd3f-7943-bcfa-95cb3dedf4e6","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":29876,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.947206Z"}}
+{"data":{"msg":"Loading ~/.dbt/profiles.yml"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-dd3f-7943-bcfa-95cb3dedf4e6","level":"info","msg":"Loading ~/.dbt/profiles.yml","name":"Generic","pid":29876,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.952452Z"}}
+{"data":{},"info":{"category":"","code":"1001","extra":{},"invocation_id":"01a1f7c3-dd3f-7943-bcfa-95cb3dedf4e6","level":"error","msg":"[error] [IoError (dbt1001)]: Profile 'retail_analytics' not found in profiles.yml\n  --> dbt_project.yml:4:10","name":"IoError","pid":29876,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.953633Z"}}
+{"data":{"completed_at":"2026-11-20T07:02:51.408871Z","elapsed":0.462150901556015,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c3-dd3f-7943-bcfa-95cb3dedf4e6","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'parse' with 1 error [462ms]","name":"CommandCompleted","pid":29876,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:51.408982Z"}}
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c4-3da3-7c43-bed8-68a02266678d","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":14308,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.624962Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe debug --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c4-3da3-7c43-bed8-68a02266678d","level":"debug","msg":"running dbt with arguments {\"command\":\"debug\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":14308,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.624993Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-3da3-7c43-bed8-68a02266678d","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":14308,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.625299Z"}}
+{"data":{"msg":"Loading ~/.dbt/profiles.yml"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-3da3-7c43-bed8-68a02266678d","level":"info","msg":"Loading ~/.dbt/profiles.yml","name":"Generic","pid":14308,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.631103Z"}}
+{"data":{},"info":{"category":"","code":"1001","extra":{},"invocation_id":"01a1f7c4-3da3-7c43-bed8-68a02266678d","level":"error","msg":"[error] [IoError (dbt1001)]: Profile 'retail_analytics' not found in profiles.yml\n  --> dbt_project.yml:4:10","name":"IoError","pid":14308,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.632310Z"}}
+{"data":{"completed_at":"2026-11-20T07:03:16.366733Z","elapsed":0.741921603679657,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c4-3da3-7c43-bed8-68a02266678d","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'debug' with 1 error [741ms]","name":"CommandCompleted","pid":14308,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:16.366903Z"}}
+==================== 2026-11-20T07:03:16.497623Z | 01a1f7c4-410c-7362-9ebe-11e5dc53f0fa ====================
+07:03:16.497957 [info ]: dbt 2.0.9
+07:03:16.517978 [info ]: Loading packages.yml
+07:03:16.518056 [info ]: Installing packages
+07:03:16.523379 [info ]: Installing retail_helpers
+07:03:16.525089 [info ]: Failed retail_helpers
+07:03:16.525200 [info ]:  Installed 1 package
+07:03:16.525446 [error]: [IoError (dbt1001)]: Failed to create symlink from ..\vendor\retail_helpers to C:\Users\prija\OneDrive\dbt2\Sample YML\project\dbt_packages\retail_helpers: A required privilege is not held by the client. (os error 1314): A required privilege is not held by the client. (os error 1314)
+07:03:16.997248 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' with 1 error [499ms]
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c4-4361-72f1-8cae-87cad80ee808","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":25444,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.095028Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe parse --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c4-4361-72f1-8cae-87cad80ee808","level":"debug","msg":"running dbt with arguments {\"command\":\"parse\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":25444,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.095061Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-4361-72f1-8cae-87cad80ee808","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":25444,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.095410Z"}}
+{"data":{"msg":"Loading ~/.dbt/profiles.yml"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-4361-72f1-8cae-87cad80ee808","level":"info","msg":"Loading ~/.dbt/profiles.yml","name":"Generic","pid":25444,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.103894Z"}}
+{"data":{},"info":{"category":"","code":"1001","extra":{},"invocation_id":"01a1f7c4-4361-72f1-8cae-87cad80ee808","level":"error","msg":"[error] [IoError (dbt1001)]: Profile 'retail_analytics' not found in profiles.yml\n  --> dbt_project.yml:4:10","name":"IoError","pid":25444,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.105281Z"}}
+{"data":{"completed_at":"2026-11-20T07:03:17.612718Z","elapsed":0.5178307890892029,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c4-4361-72f1-8cae-87cad80ee808","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'parse' with 1 error [517ms]","name":"CommandCompleted","pid":25444,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.612818Z"}}

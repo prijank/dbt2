@@ -1,0 +1,15 @@
+version: 2
+snapshots:
+  - name: snap_customers
+    description: History of customer loyalty tiers.
+    relation: source('retail_raw', 'customers')
+    config:
+      schema: history
+      unique_key: customer_id
+      strategy: timestamp
+      updated_at: updated_at
+      hard_deletes: ignore
+    columns:
+      - name: dbt_scd_id
+        description: Identifier of a historical customer version.
+        data_tests: [not_null, unique]

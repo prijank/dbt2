@@ -1,0 +1,13 @@
+selectors:
+  - name: retail_marts
+    description: Retail mart models and upstream dependencies.
+    definition:
+      method: path
+      value: models/marts
+      parents: true
+  - name: retail_smoke
+    description: Fact model and its upstream dependencies.
+    definition:
+      method: fqn
+      value: fct_order_items
+      parents: true

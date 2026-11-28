@@ -1,0 +1,23 @@
+version: 2
+models:
+  - name: fct_order_items
+    description: One row per order item. Refunds are attributed to the sale date.
+    config:
+      tags: [finance]
+      contract:
+        enforced: true
+      meta:
+        owner_team: finance_analytics
+    columns:
+      - name: order_item_id
+        description: Order-line identifier.
+        data_type: number(38,0)
+        data_tests: [not_null, unique]
+      - name: sale_date
+        description: Calendar date of the original order.
+        data_type: date
+        data_tests: [not_null]
+      - name: net_revenue
+        description: Gross amount less line discounts and all refunds, in INR.
+        data_type: number(18,2)
+        data_tests: [not_null]

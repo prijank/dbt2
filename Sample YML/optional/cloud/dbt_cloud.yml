@@ -1,0 +1,15 @@
+# Prefer the credentials file downloaded from your dbt platform account.
+# Keep populated copies private and outside Git.
+version: "1"
+context:
+  active-host: "example.us1.dbt.com"
+  active-project: "123456"
+  # defer-env-id: "234567"
+projects:
+  - project-name: "Retail Analytics"
+    project-id: "123456"
+    account-name: "Training Account"
+    account-id: "345678"
+    account-host: "example.us1.dbt.com"
+    token-name: "training-cli"
+    token-value: "REPLACE_WITH_YOUR_PRIVATE_TOKEN"

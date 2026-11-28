@@ -1,0 +1,50 @@
+==================== 2026-11-14T07:07:03.495270Z | 01a1d8e1-8fb2-7581-ac50-f36183973dc7 ====================
+07:07:03.503365 [info ]: dbt 2.0.11
+07:07:03.576406 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [81ms]
+==================== 2026-11-17T15:23:03.996124Z | 01a1ea1a-bfa4-77d3-a9da-1a5ec68d820e ====================
+15:23:04.004509 [info ]: dbt 2.0.11
+15:23:04.085068 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [88ms]
+==================== 2026-11-20T05:49:54.635082Z | 01a1f781-162d-71a3-a427-fe49e81e2379 ====================
+05:49:54.645450 [info ]: dbt 2.0.11
+05:49:54.743299 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [108ms]
+==================== 2026-11-20T06:54:36.305944Z | 01a1f7bc-510d-7c21-9858-163ea6d133ad ====================
+06:54:36.306314 [info ]: dbt 2.0.11
+06:54:36.319584 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [13ms]
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c3-d834-73c3-804d-c1e60d772ac8","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":34880,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.656382Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe debug --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c3-d834-73c3-804d-c1e60d772ac8","level":"debug","msg":"running dbt with arguments {\"command\":\"debug\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":34880,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.656417Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-d834-73c3-804d-c1e60d772ac8","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":34880,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.656818Z"}}
+{"data":{},"info":{"category":"","code":"1005","extra":{},"invocation_id":"01a1f7c3-d834-73c3-804d-c1e60d772ac8","level":"error","msg":"[error] [InvalidConfig (dbt1005)]: No profile specified in dbt_project.yml","name":"InvalidConfig","pid":34880,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:49.658166Z"}}
+{"data":{"completed_at":"2026-11-20T07:02:50.293772Z","elapsed":0.6375846862792969,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c3-d834-73c3-804d-c1e60d772ac8","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'debug' with 1 error [637ms]","name":"CommandCompleted","pid":34880,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.293877Z"}}
+==================== 2026-11-20T07:02:50.395138Z | 01a1f7c3-db16-7203-a151-81e97f7b7652 ====================
+07:02:50.395401 [info ]: dbt 2.0.9
+07:02:50.895175 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [500ms]
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c3-dd4a-7450-842b-33611902a686","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":50736,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.957018Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe parse --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c3-dd4a-7450-842b-33611902a686","level":"debug","msg":"running dbt with arguments {\"command\":\"parse\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":50736,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.957032Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c3-dd4a-7450-842b-33611902a686","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":50736,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.957207Z"}}
+{"data":{},"info":{"category":"","code":"1005","extra":{},"invocation_id":"01a1f7c3-dd4a-7450-842b-33611902a686","level":"error","msg":"[error] [InvalidConfig (dbt1005)]: No profile specified in dbt_project.yml","name":"InvalidConfig","pid":50736,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:50.958079Z"}}
+{"data":{"completed_at":"2026-11-20T07:02:51.411810Z","elapsed":0.4548717141151428,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c3-dd4a-7450-842b-33611902a686","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'parse' with 1 error [454ms]","name":"CommandCompleted","pid":50736,"thread":"tokio-rt-worker","ts":"2026-11-20T07:02:51.411883Z"}}
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c4-3e3e-7112-a924-dcd2e51abf6a","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":14048,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.779706Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe debug --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c4-3e3e-7112-a924-dcd2e51abf6a","level":"debug","msg":"running dbt with arguments {\"command\":\"debug\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":14048,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.779727Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-3e3e-7112-a924-dcd2e51abf6a","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":14048,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.779949Z"}}
+{"data":{},"info":{"category":"","code":"1005","extra":{},"invocation_id":"01a1f7c4-3e3e-7112-a924-dcd2e51abf6a","level":"error","msg":"[error] [InvalidConfig (dbt1005)]: No profile specified in dbt_project.yml","name":"InvalidConfig","pid":14048,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:15.780891Z"}}
+{"data":{"completed_at":"2026-11-20T07:03:16.288781Z","elapsed":0.509174108505249,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c4-3e3e-7112-a924-dcd2e51abf6a","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'debug' with 1 error [509ms]","name":"CommandCompleted","pid":14048,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:16.288914Z"}}
+==================== 2026-11-20T07:03:16.423059Z | 01a1f7c4-40bf-7633-94d1-839df48b60d5 ====================
+07:03:16.423363 [info ]: dbt 2.0.9
+07:03:16.961581 [info ]: 
+==================== Execution Summary =====================
+Finished 'deps' successfully [538ms]
+{"data":{"log_version":3,"version":"=2.0.9"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"01a1f7c4-433c-7812-bd38-52f979dca568","level":"info","msg":"Running with dbt=2.0.9","name":"MainReportVersion","pid":48752,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.056863Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\prija\\.local\\bin\\dbt.exe parse --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"01a1f7c4-433c-7812-bd38-52f979dca568","level":"debug","msg":"running dbt with arguments {\"command\":\"parse\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":48752,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.056889Z"}}
+{"data":{"msg":"dbt 2.0.9"},"info":{"category":"","code":"","extra":{},"invocation_id":"01a1f7c4-433c-7812-bd38-52f979dca568","level":"info","msg":"dbt 2.0.9","name":"Generic","pid":48752,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.057203Z"}}
+{"data":{},"info":{"category":"","code":"1005","extra":{},"invocation_id":"01a1f7c4-433c-7812-bd38-52f979dca568","level":"error","msg":"[error] [InvalidConfig (dbt1005)]: No profile specified in dbt_project.yml","name":"InvalidConfig","pid":48752,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.058425Z"}}
+{"data":{"completed_at":"2026-11-20T07:03:17.562359Z","elapsed":0.5055974125862122,"success":false},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"01a1f7c4-433c-7812-bd38-52f979dca568","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'parse' with 1 error [505ms]","name":"CommandCompleted","pid":48752,"thread":"tokio-rt-worker","ts":"2026-11-20T07:03:17.562458Z"}}

@@ -1,0 +1,18 @@
+version: 2
+unit_tests:
+  - name: multiple_refunds_reduce_revenue_once
+    description: Two partial refunds aggregate to one order item.
+    model: fct_order_items
+    given:
+      - input: ref('stg_order_items')
+        rows:
+          - {order_item_id: 1001, sale_date: '2026-11-01', quantity: 2, unit_price: 500, discount_amount: 100}
+          - {order_item_id: 1002, sale_date: '2026-11-01', quantity: 1, unit_price: 300, discount_amount: 0}
+      - input: ref('stg_returns')
+        rows:
+          - {order_item_id: 1001, refund_amount: 75}
+          - {order_item_id: 1001, refund_amount: 125}
+    expect:
+      rows:
+        - {order_item_id: 1001, sale_date: '2026-11-01', net_revenue: 700}
+        - {order_item_id: 1002, sale_date: '2026-11-01', net_revenue: 300}

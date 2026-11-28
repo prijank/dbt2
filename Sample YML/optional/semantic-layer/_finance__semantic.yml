@@ -1,0 +1,37 @@
+# Legacy standalone Semantic Layer format for training on existing projects.
+# Copy into project/models/marts to try it. See README for current spec.
+version: 2
+semantic_models:
+  - name: retail_order_items
+    description: Net revenue at order-line grain.
+    model: ref('fct_order_items')
+    defaults:
+      agg_time_dimension: sale_date
+    entities:
+      - name: order_item
+        type: primary
+        expr: order_item_id
+    dimensions:
+      - name: sale_date
+        type: time
+        type_params:
+          time_granularity: day
+    measures:
+      - name: net_revenue_amount
+        agg: sum
+        expr: net_revenue
+metrics:
+  - name: net_revenue
+    label: Net Revenue
+    description: Gross sales less line discounts and refunds.
+    type: simple
+    type_params:
+      measure: net_revenue_amount
+saved_queries:
+  - name: daily_sales
+    label: Daily Sales
+    description: Net revenue by original sale date.
+    query_params:
+      metrics: [net_revenue]
+      group_by:
+        - TimeDimension('metric_time', 'day')

@@ -1,0 +1,9 @@
+version: 2
+saved_queries:
+  - name: daily_sales
+    label: Daily Sales
+    description: Net revenue by original sale date.
+    query_params:
+      metrics: [net_revenue]
+      group_by:
+        - TimeDimension('metric_time', 'day')
